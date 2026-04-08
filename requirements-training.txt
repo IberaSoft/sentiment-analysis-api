@@ -1,5 +1,5 @@
 # Training dependencies
-transformers==4.53.0
+transformers==5.0.0rc3
 torch==2.8.0
 datasets==2.14.6
 scikit-learn==1.5.0
